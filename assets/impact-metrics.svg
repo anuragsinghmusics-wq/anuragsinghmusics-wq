@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Key Engineering Impact Metrics">
+  <defs>
+    <style>
+      .val { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-weight: 800; font-size: 28px; }
+      .lbl { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-weight: 600; font-size: 13.5px; fill: #E2E8F0; }
+      .sub { font-family: "Cascadia Code", "JetBrains Mono", Consolas, monospace; font-size: 11.5px; fill: #94A3B8; }
+    </style>
+  </defs>
+
+  <g transform="translate(0, 4)">
+    <rect x="0" y="0" width="285" height="112" rx="12" fill="#0E1525" stroke="#334155" />
+    <text x="20" y="42" class="val" fill="#10B981">-35% Latency</text>
+    <text x="20" y="68" class="lbl">LLM APIs &amp; INT8 Edge Vision</text>
+    <text x="20" y="90" class="sub">31.3 ms p95 · -30% Token Cost</text>
+  </g>
+
+  <g transform="translate(305, 4)">
+    <rect x="0" y="0" width="285" height="112" rx="12" fill="#0E1525" stroke="#334155" />
+    <text x="20" y="42" class="val" fill="#38BDF8">88.56% mAP</text>
+    <text x="20" y="68" class="lbl">YOLOv8s PPE Compliance</text>
+    <text x="20" y="90" class="sub">31.9 FPS · 7-Mode CI Eval Gate</text>
+  </g>
+
+  <g transform="translate(610, 4)">
+    <rect x="0" y="0" width="285" height="112" rx="12" fill="#0E1525" stroke="#334155" />
+    <text x="20" y="42" class="val" fill="#A78BFA">0.801 Micro-F1</text>
+    <text x="20" y="68" class="lbl">JusBuild Legal RAG &amp; QLoRA</text>
+    <text x="20" y="90" class="sub">+0.162 F1 2Wiki · 81.7% Verdict</text>
+  </g>
+
+  <g transform="translate(915, 4)">
+    <rect x="0" y="0" width="285" height="112" rx="12" fill="#0E1525" stroke="#334155" />
+    <text x="20" y="42" class="val" fill="#FBBF24">500+ DSA</text>
+    <text x="20" y="68" class="lbl">C++ &amp; Distributed Systems</text>
+    <text x="20" y="90" class="sub">173 Tests @ 88.6% · 0 WCAG Err</text>
+  </g>
+</svg>
